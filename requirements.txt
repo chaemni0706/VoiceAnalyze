@@ -1,0 +1,24 @@
+# 음성 처리 및 분석
+librosa>=0.9.0
+praat-parselmouth>=0.4.0
+scipy>=1.8.0
+numpy>=1.21.0
+soundfile>=0.10.0
+
+# 실시간 오디오 처리
+pyaudio>=0.2.11
+
+# 데이터 분석 및 시각화
+matplotlib>=3.5.0
+seaborn>=0.11.0
+pandas>=1.5.0
+
+# PDF 보고서 생성
+reportlab>=3.6.0
+Pillow>=8.0.0
+
+# GUI 인터페이스 (tkinter는 기본 내장)
+# 추가적으로 streamlit 사용 시: streamlit>=1.28.1
+
+# 유틸리티
+python-dateutil>=2.8.0 
